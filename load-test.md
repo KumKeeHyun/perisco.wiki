@@ -19,5 +19,16 @@
 <img width="892" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/c8cb1a39-dc95-494f-b064-d21f75c5832d">
 
 # Test2
+
+- Minikube, Calico CNI, containerd, 1 Node, 8vcpu, 32Gi mem
+- webapp replica 20, books replica 3, authors replica 3
+- 200vu, 15s-2m-15s
+- total 33207 requests
+- perisco output
+  - `k6 -> webapp` total requests: 33207
+    - `cat perisco-output.txt | grep "k6/0.46.0" | wc -l`
+  - `webapp -> books,authors` total requests: 66414
+    - `cat perisco-output.txt | grep "\"Ruby\"" | wc -l`
+
 <img width="2547" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/5eee8520-1941-429a-9b97-f12599ce8986">
 <img width="2546" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/b9946b22-45dc-4313-8830-8ae89ab8020f">
