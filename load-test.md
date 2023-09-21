@@ -1,3 +1,7 @@
+# Minikube Node Spec
+<img width="2291" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/707b8279-bb85-42d5-b3ce-6351d50631ab">
+
+
 # Test1
 - webapp replica 10, books replica 2, authors replica 2
 - 100vu, 15s-2m-15s
