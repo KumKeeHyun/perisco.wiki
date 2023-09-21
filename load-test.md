@@ -3,6 +3,7 @@
 
 
 # Test1
+- https://snapshots.raintank.io/dashboard/snapshot/tsPNCEYgViqOta156FxUHz0sYaaU5St0?orgId=2
 - Minikube, Calico CNI, containerd, 1 Node, 8vcpu, 32Gi mem
 - webapp replica 10, books replica 2, authors replica 2
 - 100vu, 15s-2m-15s
