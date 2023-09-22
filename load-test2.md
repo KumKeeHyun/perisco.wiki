@@ -7,7 +7,7 @@
 <img width="1008" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/9badbc34-a3d7-46e6-9a87-969bd5515ab3">
 <img width="1057" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/357237a8-b10c-4b02-9b3b-cdf42cfc1918">
 <img width="1057" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/85819c47-e744-419d-a094-af8d576a1817">
-<img width="1057" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/5300fb27-ea9f-4ca4-b3be-65ff2a031cdc">
+<img width="1057" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/d8778ff0-6a4b-461a-982c-3439802cc5fd">
 <img width="1057" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/2da707bf-21d1-4e08-9bae-5e3e3a9e655f">
 
 ## with perisco
