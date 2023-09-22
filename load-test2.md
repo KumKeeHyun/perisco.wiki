@@ -1,6 +1,7 @@
 # Test3
 
 ## 
+- Minikube, Calico CNI, containerd, 1 Node, 8vcpu, 32Gi mem
 - webapp 5, books 2, authors 2
 
 ## without perisco
