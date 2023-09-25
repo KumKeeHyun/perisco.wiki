@@ -52,6 +52,6 @@
 
 <img width="1034" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/8adacfa3-bf8c-499c-aa6a-e7f15cf8438c">
 <img width="1012" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/209e740e-815b-411a-a349-5ea890822709">
-<img width="2488" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/d14dd423-2a35-43db-9dd9-295b213e9f0f">
 <img width="2488" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/de7646a1-3210-4899-a4b3-d3eb7c1897dd">
+<img width="2488" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/d14dd423-2a35-43db-9dd9-295b213e9f0f">
 
