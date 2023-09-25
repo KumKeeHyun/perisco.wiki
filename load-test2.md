@@ -25,3 +25,10 @@
 <img width="1013" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/1a655f16-9454-4d3f-8767-dc4e5b3c40f4">
 <img width="1431" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/2ddcef17-4958-489c-a17d-d286abbabe33">
 <img width="1431" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/8befc260-dad9-4d58-9ba6-1c081a78fc86">
+
+## with linkerd
+
+<img width="1012" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/209e740e-815b-411a-a349-5ea890822709">
+<img width="2517" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/c99ad324-edb2-4000-91fc-912a0c14d1fd">
+
+<img width="2517" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/8a544592-f8e7-4ff3-a7fb-c0aa6206bf6e">
