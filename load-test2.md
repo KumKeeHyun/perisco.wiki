@@ -51,6 +51,7 @@
 
 ## with linkerd
 
+<img width="1034" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/8adacfa3-bf8c-499c-aa6a-e7f15cf8438c">
 <img width="1012" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/209e740e-815b-411a-a349-5ea890822709">
 <img width="2148" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/dd59ce73-bde1-4b05-8ca4-3b5c2cccc733">
 <img width="2148" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/abc98ee0-6839-4b6e-8093-170200a21ccd">
