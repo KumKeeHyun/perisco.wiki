@@ -13,10 +13,12 @@
 
 ## with perisco
 <img width="1008" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/58bc12ae-79d5-4c44-a939-2362ec73fc4e">
-<img width="1057" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/405f012e-7cab-49a0-be05-82a3e9d98431">
-<img width="1057" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/69719e48-ff8a-4e9a-a49b-323006cd355a">
+<img width="2517" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/177ec5e5-5d9c-4372-96a4-36152451f3b7">
+<img width="2148" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/0861f347-943d-41b3-ac2b-2aafbc8d69f0">
+<!--
 <img width="1057" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/4cd32afb-97aa-4d6c-8e60-94bfaddb2354">
 <img width="1057" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/5bc8866c-3803-4980-854a-53a8e0c925a3">
+-->
 <img width="905" alt="image" src="https://github.com/KumKeeHyun/perisco/assets/44857109/7260b3d1-c59e-4a9b-8b0b-95c66ff5279d">
 
 ## with pixie
